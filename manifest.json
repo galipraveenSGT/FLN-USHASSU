@@ -1,0 +1,26 @@
+{
+ "name": "FLN ఉషస్సు – 1 నుండి 5 తరగతులు",
+ "short_name": "FLN ఉషస్సు",
+ "description": "Classes 1–5 Maths, Telugu, English · © Created by Gali Praveen, SGT, Penpahad Mandal, Suryapet District, Telangana State",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#FFF8EC",
+ "theme_color": "#6741D9",
+ "lang": "te",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
